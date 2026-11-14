@@ -2,7 +2,8 @@
   --bg: #ececec;
   --text: #081215;
   --muted: #2b3232;
-  --primary: #ffcc00;
+  --primary: #e6b32f;
+  --primary-hover: #efbd3c;
   --radius-pill: 999px;
   --radius-card: 22px;
   --font-ui: "SF Pro Text", "SF Pro Display", -apple-system, BlinkMacSystemFont,
@@ -100,7 +101,7 @@ textarea {
 
 .button--primary:hover {
   transform: translateY(-1px);
-  background: #ffd633;
+  background: var(--primary-hover);
 }
 
 .home-main {
@@ -707,8 +708,8 @@ textarea {
 .stelli-nav { position: relative; z-index: 2; display: flex; justify-content: space-between; align-items: center; width: min(1376px, 100%); margin: 0 auto; padding: 34px 54px; }
 .stelli-brand { display: inline-flex; align-items: center; gap: 11px; color: var(--stelli-paper); font-family: var(--font-ui); font-size: 31px; font-weight: 300; letter-spacing: -.035em; }
 .stelli-brand img { width: 40px; height: 40px; border-radius: 11px; object-fit: cover; }
-.stelli-button { display: inline-flex; min-height: 52px; align-items: center; justify-content: center; padding: 0 27px; border-radius: var(--radius-pill); background: #ffc400; color: #fff; font-family: var(--font-ui); font-size: 15px; font-weight: 650; letter-spacing: -.02em; transition: background-color .2s ease, color .2s ease; }
-.stelli-button:hover { background: #fff; color: #ffc400; }
+.stelli-button { display: inline-flex; min-height: 52px; align-items: center; justify-content: center; padding: 0 27px; border-radius: var(--radius-pill); background: var(--primary); color: #fff; font-family: var(--font-ui); font-size: 15px; font-weight: 650; letter-spacing: -.02em; transition: background-color .2s ease, color .2s ease; }
+.stelli-button:hover { background: var(--primary-hover); color: #fff; }
 .stelli-button--nav { min-height: 48px; }
 .stelli-hero__copy { position: absolute; z-index: 2; top: 50%; width: min(720px, 60vw); margin: 0 0 0 max(54px, calc((100vw - 1376px) / 2 + 54px)); transform: translateY(-50%); }
 .stelli-hero__copy h1, .page--home .stelli-product h2, .stelli-story-card h2, .stelli-discovery h2, .stelli-access h2 { font-family: Georgia, "Times New Roman", serif; font-weight: 400; letter-spacing: -.055em; }
@@ -757,11 +758,11 @@ img.stelli-phone { display: block; min-height: 0; height: auto; padding: 0; aspe
 
 /* Pre-launch homepage: approved demo stories, clear controls, current native UI. */
 html { scroll-behavior: smooth; scroll-padding-top: 24px; }
-.skip-link { position: fixed; top: -100px; left: 16px; z-index: 20; padding: 12px 20px; background: #ffc400; color: #081215; border-radius: 8px; }
+.skip-link { position: fixed; top: -100px; left: 16px; z-index: 20; padding: 12px 20px; background: var(--primary); color: #081215; border-radius: 8px; }
 .skip-link:focus { top: 12px; }
 :focus-visible { outline: 3px solid #c9acff; outline-offset: 5px; }
 .stelli-button { color: #fff; border: 1px solid transparent; cursor: pointer; font-weight: 700; }
-.stelli-button:hover { color: #fff; background: #ffdc72; }
+.stelli-button:hover { color: #fff; background: var(--primary-hover); }
 .stelli-button:disabled { opacity: .65; cursor: wait; }
 .page--home .stelli-hero { min-height: 900px; }
 .stelli-hero__copy { width: min(790px,66vw); top: 49%; }
