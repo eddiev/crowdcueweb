@@ -1,0 +1,66 @@
+{
+  "project": "crowdcue-dev",
+  "site": "crowdcue-dev",
+  "sourceSha": "48dbbce3b65c35c12b8fee2e99a9e26d0d6d8b1f",
+  "checkedAt": "2026-11-14T06:44:39.391Z",
+  "hostingOnly": true,
+  "productionChanged": false,
+  "buttonColor": "#e6b32f",
+  "hoverColor": "#efbd3c",
+  "files": [
+    {
+      "asset": "styles.css",
+      "sha256": "ba0cf8635c18702b5e2927a01a36ada1b34c154a22537343241be3f3ca515195",
+      "matches": true
+    },
+    {
+      "asset": "how-to.css",
+      "sha256": "65ce5c294fff6699982de9744f3c16eb2a5b9fdb978fc5fc7e50dff540acaa4f",
+      "matches": true
+    },
+    {
+      "asset": "auth.html",
+      "sha256": "3760011324c02cfd4ba3127e5e9ae5848a49877f1ebdef151446cd9ea225fd86",
+      "matches": true
+    },
+    {
+      "asset": "index.html",
+      "sha256": "26cc70e56db1fe1f54c59803d3b04df4b7b859f2e7e2506fcaa09b7febb029c9",
+      "matches": true
+    },
+    {
+      "asset": "contact.html",
+      "sha256": "473eaa26af5cd478256c79b5686d7e1ab230a84e671eb7c1b7407d91f5aab59e",
+      "matches": true
+    },
+    {
+      "asset": "invite.html",
+      "sha256": "25979d8bc5c90fbb33594650d714b88301f5e26c8897c74994b651a4c6badb4e",
+      "matches": true
+    },
+    {
+      "asset": "apple-app-site-association",
+      "sha256": "6505d092af06f8aa58bc6d8edf603338e95fe89319ae3f312d7fba72559a29c9",
+      "matches": true
+    },
+    {
+      "asset": ".well-known/apple-app-site-association",
+      "sha256": "6505d092af06f8aa58bc6d8edf603338e95fe89319ae3f312d7fba72559a29c9",
+      "matches": true
+    }
+  ],
+  "browser": {
+    "homepageButtons": "rgb(230, 179, 47)",
+    "contactButton": "rgb(230, 179, 47)",
+    "guideButton": "rgb(230, 179, 47)",
+    "policyButton": "rgb(230, 179, 47)",
+    "accountActionButton": "rgb(230, 179, 47)",
+    "viewports": [
+      390,
+      1440
+    ],
+    "contactNavigation": true,
+    "noFormSubmitted": true
+  },
+  "physicalSafariRetested": false
+}
