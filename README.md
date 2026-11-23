@@ -65,3 +65,7 @@ Published November 9, 2026 from exact committed SHA `3755630cd3aba9de354f2c81d62
 ## Guest capacity documentation
 
 [Published capacity guidance](docs/CAPACITY_GUIDANCE_1000_2026-11-22.md) records the live **1,000-Guest planning limit**, active browser invitation profile, accepted DEV validation scope and completed bounded production check. Existing invitation allowances and the native 250-Guest recommendation are distinguished from the new public upper limit.
+
+## Website 1.0.3 publication (November 23)
+
+[Version updates](https://stelliapp.com/updates) is live with 1.0.3 notes and homepage/guide links. The current 1,000-Guest guidance and browser-listening content were preserved. Exact published source is `8012894b5de0caffe4082d4e56bef5ef1b4ae793` in `/Users/eddiev/Dev/stelli-website-release100`; [publication record](/Users/eddiev/Dev/stelli-website-release100/docs/WEBSITE_1_0_3_RELEASE_2026-11-23.md). This older checkout is not a complete current-site deployment bundle; use the preserved-version patch workflow rather than overwriting live content.
