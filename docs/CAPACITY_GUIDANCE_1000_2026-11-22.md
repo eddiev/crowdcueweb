@@ -1,30 +1,19 @@
-# Capacity documentation: 1,000-Guest validation
+# Published Guest capacity guidance
 
-Current accepted validation milestone: **1,000 Guests for join and synchronized playback in controlled, warmed DEV**, at the owner's 90% acceptance standard. Large-room Leave acknowledgement latency is a separate accepted limitation. Guest counts exclude the Host.
+**The 1,000-Guest guide is published.** Production now issues 1,000-browser invitations to all Hosts with an approved always-ready 20-instance pool. Existing 20/500 invitations retain their allowance. Native build 100's compiled 250-Guest planning recommendation and Apple submission were unchanged.
 
-The measured room comprised 998 logical browser Guests, one real Safari Guest and one native Echo Guest present, with a simulator Host. Complete audit scored all 998 logical Guests across four preparation/early-Stop cycles, including recovery after fifty interrupted connections. Logical audio decoding was stubbed; the Safari Guest supplied the actual browser audio witness. This evidence does not certify a fleet of 1,000 physical or all-native devices.
+[Live guide](https://stelliapp.com/how-to#group-size) · [Engineering release record](/Users/eddiev/Dev/stelli-production-capacity/docs/PRODUCTION_1000_STARTUP_RELEASE_2026-11-22.md) · [Current capacity and evidence boundaries](/Users/eddiev/Dev/stelli-production-capacity/docs/GUEST_CAPACITY.md)
 
-## Live availability and source of truth
+The accepted 1,000-Guest capacity evidence is controlled, warmed DEV join/sync testing at the owner's 90% standard, primarily browser listeners with native participants. The startup correction then passed one bounded two-actual-browser check in DEV and one in production: two starts and two Host-ended Stops per Guest, replay cache reuse, both sessions revoked and zero seats occupied after Leave. This is not a new 1,000-client production load test, a physical fleet certification or an all-native-room qualification. Large-room Leave acknowledgement latency remains a separate accepted limitation.
 
-A read-only production check on November 22 confirmed 500 browser Guests for new invitations, preserved 20-browser legacy invitations, and 0 minimum / 2 maximum instances with concurrency 80. The 1,000-Guest test used 20 minimum / 20 maximum instances. Build 100's compiled planning text remains 250 Guests. The live website currently recommends a conservative group size of up to 20 Guests.
+## Published planning advice
 
-The deployed guide includes later capacity copy that is absent from this checkout's original `how-to.html`. Prepare any publication against the live Hosting version and preserve all other file hashes/configuration; a whole-site deploy from this older checkout could overwrite unrelated released changes.
+The guide describes up to 1,000 prepared Guests with suitable connectivity, excluding the Host. It recommends browser listening for very large groups, early joining, enabled audio, a visible browser and unlocked screen, and preparation before cueing. It distinguishes the 90% validation target from per-device guarantees, explains that older invitations keep their allowance, and notes large-room Leave latency. Use a new Moment and fresh invitation for the larger allowance.
 
-The authoritative engineering record is [Guest capacity](/Users/eddiev/Dev/stelli-production-capacity/docs/GUEST_CAPACITY.md). The owner selected preparation of a 1,000-Guest production rollout before publishing that supported limit. The owner selected the always-ready 20-handler model and accepted its idle-compute baseline. Public publication is held until the matching admission and serving configuration is ready. This document performs no deployment or admission change.
+## Publication and preservation
 
-## Publication drafts held for the production rollout
+The how-to HTML was prepared against the actual live version because this checkout originally lacked later released guide changes. The publication cloned the live Hosting version and changed only `/how-to.html`; all other 88 file hashes and the Hosting configuration, association and auth routes were preserved. A whole-site deployment from an older checkout was not used.
 
-### If capacity is prepared for planned large Moments
+Published HTML source: `b0325cf3b73777cd39867499013ff999b211d9e2`; SHA-256 `a7d0694623b3baae26f827f08d5361ec8045c74b62f942d5323be6a64752204e`. Hosting version: `sites/crowdcue-775b5/versions/9c40579f3acce9af`. Live HTML and its mobile rendering were verified on November 22 Pacific / November 23 UTC. Subsequent documentation commits do not change that HTML artifact.
 
-> For planned large Moments, Stelli supports up to 1,000 Guests with prepared capacity. Arrange your large-Moment window before inviting the group, and use a fresh invitation issued for that window. Guest counts exclude the Host.
-
-### If the serving pool is kept ready around the clock
-
-> Stelli supports Moments of up to 1,000 prepared Guests with suitable network conditions. Guest counts exclude the Host. Existing invitations keep their original allowance; use a new invitation for a larger group.
-
-### Conditions to accompany either version
-
-> The 1,000-Guest validation used primarily browser listeners with native participants. For very large groups, use browser listening. Each Guest needs a stable connection and enabled audio, with the browser visible and screen unlocked. Allow time for everybody to join and prepare their clip. Connection and device differences can affect readiness and timing. Leave acknowledgements can take several seconds in large rooms.
-
-
-These are held drafts. Select the operating mode, complete the corresponding production rollout and verify current invitation allowances before publishing. Build 100’s existing 250-Guest recommendation can remain conservative planning advice; changing its compiled wording requires a later binary. Preserve original test evidence, current sign-ins/data and the existing App Review submission. In-app capacity text requires a subsequent binary; documentation edits cannot change submitted build 100.
+Backend product SHA: `4e5bac6fc26617072c21cee9e795348f1c6dfe09`. Native binary, identities, unrelated working-tree files and Apple's submission were preserved. The owner-approved roughly $263/month all-idle warm-pool baseline remains before credits and usage; it is not an all-in bill or spend cap.

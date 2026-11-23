@@ -64,4 +64,4 @@ Published November 9, 2026 from exact committed SHA `3755630cd3aba9de354f2c81d62
 
 ## Guest capacity documentation
 
-[Capacity validation and publication guidance](docs/CAPACITY_GUIDANCE_1000_2026-11-22.md) records the accepted **1,000-Guest join/sync validation**, current production availability and reviewable public wording. The 1,000-Guest result describes controlled DEV validation; use the deployed admission/serving settings when describing the public service. Preserve the live site's later guide changes when preparing a narrow publication.
+[Published capacity guidance](docs/CAPACITY_GUIDANCE_1000_2026-11-22.md) records the live **1,000-Guest planning limit**, active browser invitation profile, accepted DEV validation scope and completed bounded production check. Existing invitation allowances and the native 250-Guest recommendation are distinguished from the new public upper limit.
