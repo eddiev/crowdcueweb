@@ -4,9 +4,12 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Stelli | Create. Invite. Cue the Moment.</title>
-    <meta name="description" content="Create a Moment, invite your guests, and cue audio clips across their phones—in sync." />
+    <meta
+      name="description"
+      content="Create a Moment, share an invitation, and cue audio across your Guests’ phones. Guests can listen in Stelli or Safari."
+    />
     <meta name="robots" content="index,follow" />
-    <meta name="theme-color" content="#071027" />
+    <meta name="theme-color" content="#faf9f4" />
     <link rel="canonical" href="https://stelliapp.com/" />
     <link rel="icon" type="image/png" sizes="32x32" href="assets/stelli-logo-web.png" />
     <link rel="icon" type="image/png" sizes="192x192" href="assets/stelli-logo-web.png" />
@@ -14,80 +17,352 @@
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Stelli" />
     <meta property="og:title" content="Stelli | Create. Invite. Cue the Moment." />
-    <meta property="og:description" content="Bring your people together with sound. Create a Moment, invite your guests, and cue the right clip." />
+    <meta
+      property="og:description"
+      content="Bring your people together with sound. Host in Stelli; invited Guests can listen in Safari without an app or account."
+    />
     <meta property="og:url" content="https://stelliapp.com/" />
     <meta property="og:image" content="https://stelliapp.com/assets/hero-overlook.png" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Stelli | Create. Invite. Cue the Moment." />
-    <meta name="twitter:description" content="Bring your people together with sound. Create a Moment, invite your guests, and cue the right clip." />
+    <meta
+      name="twitter:description"
+      content="Bring your people together with sound. Host in Stelli; invited Guests can listen in Safari without an app or account."
+    />
     <meta name="twitter:image" content="https://stelliapp.com/assets/hero-overlook.png" />
     <script type="application/ld+json">
-      {"@context":"https://schema.org","@type":"Organization","name":"Stelli","url":"https://stelliapp.com/","logo":"https://stelliapp.com/assets/stelli-logo-web.png","email":"support@stelliapp.com"}
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Stelli",
+        "url": "https://stelliapp.com/",
+        "logo": "https://stelliapp.com/assets/stelli-logo-web.png",
+        "email": "support@stelliapp.com"
+      }
     </script>
-    <link rel="stylesheet" href="styles.css?v=20261113-duo-layout" />
+
+    <link rel="stylesheet" href="stelli.css?v=2" />
+    <link rel="stylesheet" href="homepage.css?v=3" />
+
+    <style>
+      .native-product-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(1rem, 3vw, 2rem); margin-top: clamp(1.5rem, 4vw, 3rem); }
+      .native-product-pair img, .native-product-image { display: block; width: 100%; height: auto; border-radius: clamp(.75rem, 2vw, 1.5rem); }
+      .native-product-image { margin-top: 1.5rem; }
+      @media (max-width: 680px) { .native-product-pair { grid-template-columns: minmax(0, 1fr); } }
+    </style>
   </head>
-  <body class="page page--home">
+  <body id="top">
     <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="stelli-nav">
+      <a class="stelli-brand" href="#top" aria-label="Stelli home"
+        ><img src="assets/stelli-logo-web.png" alt="" width="40" height="40" /><span
+          >Stelli</span
+        ></a
+      >
+      <nav class="stelli-nav__links" aria-label="Main navigation">
+        <a class="stelli-nav__guide" href="/how-to">How to use Stelli</a
+        ><a class="stelli-button stelli-button--nav" href="contact.html"
+          >Contact us <span class="arrow arrow-out" aria-hidden="true"></span
+        ></a>
+      </nav>
+    </header>
     <main id="main-content">
-      <section class="stelli-hero" id="top" aria-label="Stelli introduction">
-        <div class="stelli-hero__scenes" aria-hidden="true">
-          <img class="is-active" src="assets/hero-overlook.png" alt="" fetchpriority="high" />
-          <img src="assets/hero-ballpark-v3.png" alt="" />
-          <img src="assets/hero-museum-v4.png" alt="" />
-          <div class="stelli-hero__shade"></div>
-        </div>
-        <header class="stelli-nav">
-          <a class="stelli-brand" href="#top" aria-label="Stelli home"><img src="assets/stelli-logo-web.png" alt="" width="40" height="40" /><span>Stelli</span></a>
-          <nav class="stelli-nav__links" aria-label="Main navigation"><a class="stelli-nav__guide" href="/how-to">How to use Stelli</a><a class="stelli-button stelli-button--nav" href="contact.html">Contact us</a></nav>
-        </header>
-        <div class="stelli-hero__copy">
-          <h1><span>Create.</span><span>Invite.</span><span>Cue the Moment.</span></h1>
-          <div class="stelli-accent-rule" aria-hidden="true"><span></span></div>
-          <p>Bring your people together with sound. Create a Moment, invite your guests, and cue audio clips across their phones—in sync.</p>
-          <div class="hero-cta"><div class="hero-actions"><a class="app-store-badge" href="https://apps.apple.com/us/app/stelli/id6755968212" aria-label="Download Stelli on the App Store"><img src="assets/download-on-the-app-store.svg" alt="Download on the App Store" width="156" height="52" /></a><a class="stelli-button" href="#demos">Watch a demo</a></div><p class="hero-availability">Available for iPhone and iPhone Duo.</p></div>
-        </div>
-        <p class="stelli-hero__caption">Friends at sunset</p>
-        <div class="stelli-scene-controls" aria-label="Hero scenes">
-          <button class="is-current" type="button" aria-label="Show friends at sunset" aria-pressed="true"><span></span></button>
-          <button type="button" aria-label="Show a shared game" aria-pressed="false"><span></span></button>
-          <button type="button" aria-label="Show a guided place" aria-pressed="false"><span></span></button>
-          <button class="scene-pause" type="button" aria-label="Pause changing scenes">Pause</button>
-        </div>
-      </section>
-      <section class="stelli-demos section-pad" id="demos" aria-labelledby="demos-heading">
-        <div class="section-heading"><p class="stelli-eyebrow">SEE IT IN ACTION</p><h2 id="demos-heading">A Moment starts with your people.</h2><p>Different places. Different sounds. The same simple way to bring everyone in.</p></div>
-        <div class="demo-carousel" role="region" aria-roledescription="carousel" aria-label="Stelli video demos">
-          <div class="demo-carousel__controls" hidden>
-            <p class="demo-carousel__status" aria-live="polite" aria-atomic="true">1–3 of 6</p>
-            <button type="button" class="demo-carousel__previous" aria-label="Previous video" aria-controls="demo-track" disabled><span aria-hidden="true">←</span></button>
-            <button type="button" class="demo-carousel__next" aria-label="Next video" aria-controls="demo-track"><span aria-hidden="true">→</span></button>
+      <div class="intro">
+        <h1><span>Create.</span><span>Invite.</span><span>Cue the Moment.</span></h1>
+        <div class="lead">
+          <p>
+            Bring your people together through sound. You choose what plays and when. Everyone hears
+            it together, in sync, on their own device.
+          </p>
+          <div class="actions">
+            <a href="https://apps.apple.com/us/app/stelli/id6755968212"
+              ><img src="assets/download-on-the-app-store.svg" alt="Download on the App Store" /></a
+            ><a href="#demos"><span class="play" aria-hidden="true"></span>See it in action</a>
           </div>
-          <div class="demo-track" id="demo-track" tabindex="0" aria-label="Video cards; use left and right arrow keys to browse">
-            <article class="demo-card" role="group" aria-roledescription="slide" aria-label="1 of 6: Sunset Sessions"><button class="demo-poster" data-demo="sunset-sessions" aria-haspopup="dialog" aria-controls="demo-player" aria-label="Watch Sunset Sessions demo"><img src="assets/demos/sunset-sessions-friends.webp" alt="Four friends sharing a sunset view over the city" width="540" height="960" loading="lazy" /><span>Watch demo <small>38 seconds · Sound on</small></span></button><div class="demo-copy"><p class="stelli-eyebrow">SUNSET SESSIONS</p><h3>Your friends. Your soundtrack.</h3><p>Gather somewhere good. Cue a sound that brings you together.</p></div></article>
-            <article class="demo-card" role="group" aria-roledescription="slide" aria-label="2 of 6: Our usual"><button class="demo-poster" data-demo="our-usual" aria-haspopup="dialog" aria-controls="demo-player" aria-label="Watch Our usual demo"><img src="assets/demos/our-usual.webp?v=5-continuous-20261110" alt="A couple sharing a quiet listening moment from separate homes" width="540" height="960" loading="lazy" /><span>Watch demo <small>36 seconds · Sound on</small></span></button><div class="demo-copy"><p class="stelli-eyebrow">OUR USUAL</p><h3>Different cities. Same little ritual.</h3><p>Cue a familiar sound and share a little company, wherever you are.</p></div></article>
-            <article class="demo-card" role="group" aria-roledescription="slide" aria-label="3 of 6: Discover"><button class="demo-poster" data-demo="discover-museum" aria-haspopup="dialog" aria-controls="demo-player" aria-label="Watch Discover demo"><img src="assets/demos/discover-museum.webp" alt="A visitor listening through earbuds while exploring an illustrative museum gallery" width="540" height="960" loading="lazy" /><span>Watch demo <small>40 seconds · Sound on</small></span></button><div class="demo-copy"><p class="stelli-eyebrow">DISCOVER</p><h3>Let a place tell its story.</h3><p>Find nearby recorded Moments. Listen at your own pace.</p></div></article>
-            <article class="demo-card" role="group" aria-roledescription="slide" aria-label="4 of 6: Ball Game"><button class="demo-poster" data-demo="ball-game" aria-haspopup="dialog" aria-controls="demo-player" aria-label="Watch Ball Game demo"><img src="assets/demos/ball-game.webp" alt="Four phones on ballpark bleachers ready for a shared cheer" width="540" height="960" loading="lazy" /><span>Watch demo <small>39 seconds · Sound on</small></span></button><div class="demo-copy"><p class="stelli-eyebrow">BALL GAME</p><h3>Give your team a shared cheer.</h3><p>Bring your fellow fans into the Moment. Cue it when it counts.</p></div></article>
-            <article class="demo-card" role="group" aria-roledescription="slide" aria-label="5 of 6: D&amp;D"><button class="demo-poster" data-demo="game-night" aria-haspopup="dialog" aria-controls="demo-player" aria-label="Watch D&D demo"><img src="assets/demos/game-night.webp" alt="Two phones beside dice and a dragon miniature on a game table" width="540" height="960" loading="lazy" /><span>Watch demo <small>33 seconds · Sound on</small></span></button><div class="demo-copy"><p class="stelli-eyebrow">D&amp;D</p><h3>Set the scene. Then surprise them.</h3><p>A little atmosphere. A perfectly timed arrival. Let sound tell part of the story.</p></div></article>
-            <article class="demo-card" role="group" aria-roledescription="slide" aria-label="6 of 6: Friendsgiving"><button class="demo-poster" data-demo="friendsgiving" aria-haspopup="dialog" aria-controls="demo-player" aria-label="Watch Friendsgiving demo"><img src="assets/demos/friendsgiving.webp?v=5-frank-20261103" alt="Friends laughing around a Friendsgiving dinner table" width="540" height="960" loading="lazy" /><span>Watch demo <small>37 seconds · Sound on</small></span></button><div class="demo-copy"><p class="stelli-eyebrow">FRIENDSGIVING</p><h3>Some things are better heard.</h3><p>Share the laughter with friends who couldn’t make it.</p></div></article>
+          <small>Available for iPhone and iPhone Duo.</small>
+        </div>
+        <figure>
+          <div class="photo">
+            <img fetchpriority="high" alt="Friends at sunset" src="assets/hero-overlook.png" />
+          </div>
+          <figcaption>
+            <div class="scene" aria-live="polite"><b>01 / 03</b><span>Friends at sunset</span></div>
+            <div class="buttons" hidden>
+              <button aria-label="Previous photo">
+                <span class="arrow arrow-left" aria-hidden="true"></span></button
+              ><button aria-label="Next photo">
+                <span class="arrow arrow-right" aria-hidden="true"></span>
+              </button>
+            </div>
+          </figcaption>
+        </figure>
+      </div>
+      <section id="demos">
+        <div class="sectiontop">
+          <i class="disc"></i>See it in action
+          <div class="buttons" hidden>
+            <small id="count" aria-live="polite"></small
+            ><button aria-label="Previous story">
+              <span class="arrow arrow-left" aria-hidden="true"></span></button
+            ><button aria-label="Next story">
+              <span class="arrow arrow-right" aria-hidden="true"></span>
+            </button>
           </div>
         </div>
-        <p class="demo-note">Watch with sound on. Shared Moments play in sync; Discover lets you listen at your own pace.</p>
-        <noscript><p class="no-script-links">Watch the demos: <a href="assets/demos/sunset-sessions.mp4">Sunset Sessions</a> · <a href="assets/demos/our-usual.mp4?v=5-continuous-20261110">Our usual</a> · <a href="assets/demos/discover-museum.mp4">Discover</a> · <a href="assets/demos/ball-game.mp4">Ball Game</a> · <a href="assets/demos/game-night.mp4">D&amp;D</a> · <a href="assets/demos/friendsgiving.mp4?v=5-frank-20261103">Friendsgiving</a></p></noscript>
-      </section>
-      <section class="stelli-how section-pad" id="how-it-works" aria-labelledby="how-heading">
-        <div class="section-heading"><p class="stelli-eyebrow">THREE SIMPLE STEPS</p><h2 id="how-heading">You choose the sound.<br />You cue the Moment.</h2></div>
-        <div class="how-grid">
-          <article class="how-card"><p class="step-number">01</p><h3>Create.</h3><p>Name your Moment and add the sounds you want to share.</p><img src="assets/demos/how-create.webp" alt="Native Stelli setup showing the Sunset Sessions Moment name" width="720" height="540" loading="lazy" /></article>
-          <article class="how-card"><p class="step-number">02</p><h3>Invite.</h3><p>Share the Moment code so your guests can join.</p><img src="assets/demos/how-invite.webp" alt="Stelli Host menu with Copy Moment Code" width="720" height="540" loading="lazy" /></article>
-          <article class="how-card"><p class="step-number">03</p><h3>Cue the Moment.</h3><p>Choose a clip and cue synchronized playback for ready devices.</p><img src="assets/demos/how-cue.webp" alt="Golden Hour in the Host’s native Stelli playlist" width="720" height="540" loading="lazy" /></article>
+        <h2>Look up. Listen in.<br />Your phone will be fine.</h2>
+        <div class="demo-intro">
+          <p>
+            Some moments deserve your full attention. The people around you. The view in front of
+            you. The feeling of being together.
+          </p>
+          <p><b>Stelli gives those moments a soundtrack.</b></p>
+        </div>
+        <div class="stories" tabindex="0" role="region" aria-label="Seven Moment examples">
+          <article class="story">
+            <a
+              class="video-link"
+              href="assets/demos/meet-stelli-light-v2.mp4"
+              aria-haspopup="dialog"
+              aria-label="Watch Meet Stelli with sound, 14 seconds"
+              ><img src="assets/demos/meet-stelli-light-v2.webp" alt="" loading="lazy" /><span
+                >Watch demo · 14s · Sound on</span
+              ></a
+            ><b>Meet Stelli</b>
+            <h3>Your people. Your orbit.</h3>
+            <p>Invite your people. Cue a sound. Share a moment together, wherever you are.</p>
+          </article>
+          <article class="story">
+            <a
+              class="video-link"
+              href="assets/demos/sunset-sessions-light-v2.mp4"
+              aria-haspopup="dialog"
+              aria-label="Watch Sunset Sessions with sound, 38 seconds"
+              ><img src="assets/demos/sunset-sessions-light-v2.webp" alt="" loading="lazy" /><span
+                >Watch demo · 38s · Sound on</span
+              ></a
+            ><b>Sunset Sessions</b>
+            <h3>Your friends. Your soundtrack.</h3>
+            <p>
+              The sun is setting. Your favorite people are here. Cue the perfect song and take it
+              all in.
+            </p>
+          </article>
+          <article class="story">
+            <a
+              class="video-link"
+              href="assets/demos/discover-museum-light-v4.mp4"
+              aria-haspopup="dialog"
+              aria-label="Watch Discover Museum with sound, 27 seconds"
+              ><img src="assets/demos/discover-museum-light-v4.webp" alt="" loading="lazy" /><span
+                >Watch demo · 27s · Sound on</span
+              ></a
+            ><b>Discover Museum</b>
+            <h3>Let a place tell its story.</h3>
+            <p>
+              Stand before a painting and hear the story behind it. Discover recorded Moments and
+              listen at your own pace, right where the story unfolds.
+            </p>
+          </article>
+          <article class="story">
+            <figure class="pair">
+              <img
+                alt="A woman preparing dinner in her kitchen"
+                loading="lazy"
+                src="assets/demos/story-woman-anchor.webp"
+              /><img
+                alt="A man in another city smiling as he makes dinner"
+                loading="lazy"
+                src="assets/demos/story-man-anchor.webp"
+              />
+            </figure>
+            <b>Our Usual</b>
+            <h3>Different cities. Same little ritual.</h3>
+            <p>
+              Two kitchens, a thousand miles apart. Cue the song you always cook to and make dinner
+              together.
+            </p>
+          </article>
+          <article class="story">
+            <figure class="field">
+              <img
+                alt="Friends in the stands watching a ball game at dusk"
+                loading="lazy"
+                src="assets/demos/story-hero-ballpark-v3.webp"
+              />
+            </figure>
+            <b>Ball Game</b>
+            <h3>Give your team a shared cheer.</h3>
+            <p>
+              Your player steps up to the plate. Cue the cheer you recorded together and let them
+              hear it from the stands.
+            </p>
+          </article>
+          <article class="story">
+            <figure class="dragon">
+              <img
+                alt="Two players exchange a glance over a dragon miniature and a dungeon map"
+                loading="lazy"
+                src="assets/demos/story-game-night.webp"
+              />
+            </figure>
+            <b>D&amp;D</b>
+            <h3>Let them hear it before they see it.</h3>
+            <p>
+              The party stops at the cave entrance. You cue a low growl. Suddenly, nobody wants to
+              go first.
+            </p>
+          </article>
+          <article class="story">
+            <figure class="meal">
+              <img
+                alt="Friends laughing over a holiday meal"
+                loading="lazy"
+                src="assets/demos/story-around-the-table.webp"
+              />
+            </figure>
+            <b>Friendsgiving</b>
+            <h3>A place at the table.</h3>
+            <p>
+              One friend couldn’t make it. Record the toast and cue it for them later, laughter and
+              all.
+            </p>
+          </article>
         </div>
       </section>
-      <section class="playback-disclosure section-pad" aria-labelledby="playback-requirements"><div class="section-heading"><p class="stelli-eyebrow">BEFORE YOU CUE</p><h2 id="playback-requirements">A connection that<br />keeps you together.</h2></div><div class="playback-disclosure__copy"><p>For the best synchronized playback, use a stable Wi‑Fi or cellular connection and keep Stelli open. Clips can also play in sync while Stelli is in the background or your device is locked, provided you remain joined to the Moment, the clip finishes preloading, and your device receives the playback cue in time. Network conditions and device background restrictions can prevent playback. If a device isn’t ready before the scheduled start, Stelli skips the clip on that device rather than playing it late.</p><p>Stelli preloads upcoming clips using your internet connection. Data use depends on clip size and whether a download is needed; cellular charges may apply.</p><a href="/how-to#playback">Read the playback guide →</a></div></section>
-      <section class="stelli-sounds section-pad" aria-labelledby="sounds-heading"><div><p class="stelli-eyebrow">YOUR CLIP LIBRARY</p><h2 id="sounds-heading">Start with a sound<br />that means something.</h2></div><div class="sounds-copy"><p>Record a cheer, an introduction, a little atmosphere, or something only your friends will understand. Save it in your Clip Library and add it to a Moment when you’re ready.</p><p>Already have a clip? You can import audio too. Arrange your playlist, choose the next clip, and lead the experience from your phone.</p><p class="sounds-detail">Guests listen on their own phones, aloud together or with headphones.</p></div></section>
-      <section class="stelli-discovery" id="discover" aria-labelledby="discovery-heading"><figure class="stelli-discovery__field" aria-hidden="true"><img src="assets/discovery-constellation-map.png" alt="" loading="lazy" /></figure><div class="stelli-discovery__copy"><p class="stelli-eyebrow">DISCOVER</p><h2 id="discovery-heading">Let a place<br />tell its story.</h2><p>Hosts can make a curated audio Moment available at a chosen location. Signed-in Stelli listeners within its location area can explore the clips at their own pace.</p><p>Following the Host isn’t required to discover or listen. It’s another way to experience the sounds and perspectives connected to a place.</p></div></section>
+      <section id="how-it-works">
+        <div class="sectiontop">
+          <i class="disc" style="--accent: #bbcb40"></i>Three simple steps
+        </div>
+        <h2>It starts with you.</h2>
+        <div class="steps">
+          <article>
+            <b>01</b>
+            <h3>Create.</h3>
+            <p>Name your Moment and choose the sounds you want to share.</p>
+            <img loading="lazy" src="assets/demos/how-create.webp?v=d8ce4eda11" alt="The New Moment sheet with Sunset Sessions entered" />
+          </article>
+          <article>
+            <b>02</b>
+            <h3>Invite.</h3>
+            <p>Share one invitation. Your Guests can join in Stelli or listen in Safari.</p>
+            <img loading="lazy" src="assets/demos/how-invite.webp?v=9c14eef81b" alt="Invite Guests and Co-hosts choices in Stelli" />
+          </article>
+          <article>
+            <b>03</b>
+            <h3>Cue the Moment.</h3>
+            <p>When the time is right, choose a clip and press play. Everyone hears it together.</p>
+            <img loading="lazy" src="assets/demos/how-cue.webp?v=7e16ff962a" alt="The Host playlist with Play all, Add Clips, and Golden Hour" />
+          </article>
+        </div>
+        <div class="native-product-pair">
+          <img loading="lazy" width="1500" height="1100" src="assets/demos/host-and-guest.webp" alt="Stelli’s Host dashboard beside the Guest’s listening screen" />
+          <img loading="lazy" width="1500" height="1100" src="assets/demos/duo-host.webp" alt="The Host dashboard on the iPhone Duo outer display" />
+        </div>
+      </section>
+      <section class="split guest" id="web-guests">
+        <div>
+          <div class="sectiontop">
+            <i class="disc" style="--accent: #ffcc00"></i>For your Guests
+          </div>
+          <h2>An invitation is all they need.</h2>
+          <p>
+            One link brings everyone into your private Moment. Guests with Stelli can join in the
+            app. Guests without it can listen in Safari on iPhone without downloading an app or
+            creating an account.
+          </p>
+          <ol>
+            <li>Open the invitation.</li>
+            <li>Enable audio.</li>
+            <li>Listen for the cue.</li>
+          </ol>
+          <a href="/how-to#browser-guests"
+            >How browser listening works <span class="arrow arrow-right" aria-hidden="true"></span
+          ></a>
+        </div>
+        <figure>
+          <div class="frame">
+            <img
+              loading="lazy"
+              src="assets/web-guest-listening.png?v=4616f0b3"
+              alt="Sunset Sessions in Safari, ready for Alex to start the next clip"
+            />
+          </div>
+          <small>Same Moment. One simple way to listen.</small>
+        </figure>
+      </section>
+      <section class="split library">
+        <div>
+          <div class="sectiontop">Your Clip Library</div>
+          <h2>Make it personal.</h2>
+        </div>
+        <div>
+          <p>
+            A familiar voice. A favorite sound. An inside joke that only your friends will
+            understand.
+          </p>
+          <p>
+            Record your own clips or import audio into your Clip Library. Build a playlist for your
+            Moment and decide what everyone hears and when.
+          </p>
+          <img class="native-product-image" loading="lazy" width="1500" height="1100" src="assets/demos/clip-library.webp" alt="Recorded and imported clips in Stelli’s Clip Library" />
+        </div>
+      </section>
+      <section id="explore" class="split explore">
+        <span id="discover" aria-hidden="true"></span>
+        <div>
+          <div class="sectiontop"><i class="disc" style="--accent: #449dff"></i>Explore</div>
+          <h2>Every place has a story.</h2>
+          <p>
+            Find public Moments by name, Host or place. Explore the map and save the ones you’d like
+            to revisit.
+          </p>
+          <p>
+            With Discover Moments, listen to recorded experiences at your own pace when you’re
+            there.
+          </p>
+          <a href="/how-to#explore"
+            >Explore the guide <span class="arrow arrow-right" aria-hidden="true"></span
+          ></a>
+        </div>
+        <img class="native-product-image" loading="lazy" width="1500" height="1100" src="assets/demos/discover.webp" alt="The Gallery Walk Discover Moment inside its listening area" />
+      </section>
+      <section class="closing">
+        <h2>Be in the Moment.</h2>
+        <p>Bring your people together through sound.</p>
+        <a href="https://apps.apple.com/us/app/stelli/id6755968212"
+          ><img
+            width="160"
+            src="assets/download-on-the-app-store.svg"
+            alt="Download on the App Store"
+        /></a>
+      </section>
     </main>
-    <footer class="stelli-footer"><a class="stelli-brand" href="#top"><img src="assets/stelli-logo-web.png" alt="" width="30" height="30" /><span>Stelli</span></a><div class="stelli-footer__links"><a href="/how-to">How to use Stelli</a><a href="https://www.instagram.com/stelli.app/" aria-label="Stelli on Instagram">Instagram</a><a href="https://www.tiktok.com/@stelliapp" aria-label="Stelli on TikTok">TikTok</a><a href="privacypolicy.html">Privacy Policy</a><a href="termsofservice.html">Terms of Service</a><a href="contact.html">Contact us</a><span>© 2026 Stellation LLC</span></div></footer>
-    <dialog id="demo-player" class="demo-dialog" aria-labelledby="demo-title"><div class="demo-dialog__bar"><h2 id="demo-title">Stelli demo</h2><button type="button" class="demo-close" aria-label="Close demo">Close</button></div><video controls playsinline preload="none" aria-label="Stelli product demonstration"></video><p class="demo-dialog__note">Audio is part of the experience. Use the player’s sound controls.</p></dialog>
-    <script src="script.js?v=20261110-our-usual-v5" defer></script>
+    <footer class="stelli-footer">
+      <a class="stelli-brand" href="#top"
+        ><img src="assets/stelli-logo-web.png" alt="" width="30" height="30" /><span
+          >Stelli</span
+        ></a
+      >
+      <div class="stelli-footer__links">
+        <a href="/how-to">How to use Stelli</a><a href="/updates">Version updates</a
+        ><a href="https://www.instagram.com/stelli.app/" aria-label="Stelli on Instagram"
+          >Instagram</a
+        ><a href="https://www.tiktok.com/@stelliapp" aria-label="Stelli on TikTok">TikTok</a
+        ><a href="privacypolicy.html">Privacy Policy</a
+        ><a href="termsofservice.html">Terms of Service</a><a href="contact.html">Contact us</a
+        ><span>© 2026 Stellation LLC</span>
+      </div>
+    </footer>
+    <dialog id="demo-player" class="demo-dialog" aria-labelledby="demo-title">
+      <div class="demo-dialog__bar">
+        <h2 id="demo-title">Stelli demo</h2>
+        <button type="button" class="demo-close" aria-label="Close demo">Close</button>
+      </div>
+      <video controls playsinline preload="none" aria-label="Stelli product demonstration"></video>
+      <p class="demo-dialog__note">
+        Audio is part of the experience. Use the player’s sound controls.
+      </p>
+    </dialog>
+    <script src="script.js?v=refresh1" defer></script>
   </body>
 </html>
