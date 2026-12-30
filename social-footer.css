@@ -1,0 +1,36 @@
+.social-links {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 2px;
+}
+.social-links a {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+}
+.social-links a:hover,
+.social-links a:focus-visible {
+  background: #ffcc00;
+  color: #101015;
+}
+
+@media (max-width: 900px) {
+  .stelli-footer {
+    position: relative;
+  }
+  .stelli-footer .stelli-brand {
+    width: fit-content;
+    min-height: 44px;
+  }
+  .stelli-footer__links {
+    flex-basis: 100%;
+  }
+  .stelli-footer .social-links {
+    position: absolute;
+    top: 36px;
+    right: var(--x);
+  }
+}
