@@ -7,17 +7,17 @@
     "refreshAppScreenshots": false
   },
   "Sunset-Sessions": {
-    "revision": "02",
-    "asset": "assets/demos/sunset-sessions-motion-02-391faf78.mp4",
-    "sha256": "391faf78c899ebce05b83ac6c64e1247cdc3e2b7a26cedb637187f719998217c",
+    "revision": "1.2-r2",
+    "asset": "assets/demos/sunset-sessions-12-r2-3134a415.mp4",
+    "sha256": "3134a415b61b1cf4e75046fbbe551ad93d69d8e4ed0fc09e1ed6f485a12a2be6",
     "approved": "2026-12-29",
-    "refreshAppScreenshots": true
+    "refreshAppScreenshots": false
   },
   "Discover-Museum": {
-    "revision": "03",
-    "asset": "assets/demos/discover-museum-motion-03-64b52cbd.mp4",
-    "sha256": "64b52cbd20d0c80eaa320d3aa15c9b717bb6a6c55d03b90583b858c5bed38d43",
+    "revision": "1.2-r3",
+    "asset": "assets/demos/discover-museum-12-r3-7fae1d52.mp4",
+    "sha256": "7fae1d5294cfc608afae7ff237631882577078cd32a95df378955bac56f60a92",
     "approved": "2026-12-29",
-    "refreshAppScreenshots": true
+    "refreshAppScreenshots": false
   }
 }
