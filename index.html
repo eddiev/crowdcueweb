@@ -49,6 +49,8 @@
       .native-product-pair img, .native-product-image { display: block; width: 100%; height: auto; border-radius: clamp(.75rem, 2vw, 1.5rem); }
       .native-product-image { margin-top: 1.5rem; }
       @media (max-width: 680px) { .native-product-pair { grid-template-columns: minmax(0, 1fr); } }
+      #demos > .buttons { justify-content: flex-end; margin-top: 12px; font-weight: 600; }
+      #demos > .buttons + .stories { margin-top: 8px; }
     </style>
     <link rel="stylesheet" href="/social-footer.css?v=1" />
   </head>
@@ -90,9 +92,9 @@
             <div class="scene" aria-live="polite"><b>01 / 03</b><span>Friends at sunset</span></div>
             <div class="buttons" hidden>
               <button aria-label="Previous photo">
-                <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" style="vertical-align: middle"><path d="M21 12H3 M11 4L3 12L11 20" fill="none" stroke="currentColor" stroke-width="2.6" /></svg></button
+                <span class="arrow arrow-left" aria-hidden="true"></span></button
               ><button aria-label="Next photo">
-                <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" style="vertical-align: middle"><path d="M3 12H21 M13 4L21 12L13 20" fill="none" stroke="currentColor" stroke-width="2.6" /></svg>
+                <span class="arrow arrow-right" aria-hidden="true"></span>
               </button>
             </div>
           </figcaption>
@@ -101,14 +103,6 @@
       <section id="demos">
         <div class="sectiontop">
           <i class="disc"></i>See it in action
-          <div class="buttons" hidden>
-            <small id="count" aria-live="polite"></small
-            ><button aria-label="Previous story">
-              <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" style="vertical-align: middle"><path d="M21 12H3 M11 4L3 12L11 20" fill="none" stroke="currentColor" stroke-width="2.6" /></svg></button
-            ><button aria-label="Next story">
-              <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" style="vertical-align: middle"><path d="M3 12H21 M13 4L21 12L13 20" fill="none" stroke="currentColor" stroke-width="2.6" /></svg>
-            </button>
-          </div>
         </div>
         <h2>Look up. Listen in.<br />Your phone will be fine.</h2>
         <div class="demo-intro">
@@ -117,6 +111,14 @@
             you. The feeling of being together.
           </p>
           <p><b>Stelli gives those moments a soundtrack.</b></p>
+        </div>
+        <div class="buttons" hidden>
+          <small id="count" aria-live="polite"></small
+          ><button aria-label="Previous story">
+            <span class="arrow arrow-left" aria-hidden="true"></span></button
+          ><button aria-label="Next story">
+            <span class="arrow arrow-right" aria-hidden="true"></span>
+          </button>
         </div>
         <div class="stories" tabindex="0" role="region" aria-label="Five Stelli demos">
           <article class="story">
