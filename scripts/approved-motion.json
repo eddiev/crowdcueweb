@@ -19,5 +19,17 @@
     "sha256": "7fae1d5294cfc608afae7ff237631882577078cd32a95df378955bac56f60a92",
     "approved": "2026-12-29",
     "refreshAppScreenshots": false
+  },
+  "Synchronized-Playback": {
+    "asset": "assets/demos/synchronized-playback-60b1eaac.mp4",
+    "sha256": "60b1eaacbb4ee9c46c00e7959cd1876a7743caaf9fdf23648010e36fced8e4b9",
+    "poster": "assets/demos/synchronized-playback-60b1eaac.webp",
+    "approved": "2026-12-30"
+  },
+  "Co-hosts": {
+    "asset": "assets/demos/co-hosts-1821c9ae.mp4",
+    "sha256": "1821c9ae04c4604745918699424295aac931c69ba5ead5fd0dc65650f7279be8",
+    "poster": "assets/demos/co-hosts-1821c9ae.webp",
+    "approved": "2026-12-30"
   }
 }
