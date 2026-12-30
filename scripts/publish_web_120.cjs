@@ -13,7 +13,7 @@ assert.equal(dir, '/private/tmp/stelli-web-120/deploy/' + site);
 const root = path.resolve(__dirname, '..');
 const git = args => cp.execFileSync('git', args, {cwd: root});
 const sha = git(['rev-parse', 'HEAD']).toString().trim();
-assert(fs.readFileSync(__filename).equals(git(['show', sha + ':scripts/publish_marketing_158.cjs'])));
+assert(fs.readFileSync(__filename).equals(git(['show', sha + ':scripts/publish_web_120.cjs'])));
 const names = ['index.html', 'how-to.html', 'updates.html'];
 const files = Object.fromEntries(names.map(n => {
   const b = fs.readFileSync(path.join(root, n));
