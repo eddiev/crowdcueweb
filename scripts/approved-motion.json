@@ -1,35 +1,51 @@
 {
   "Meet-Stelli": {
-    "revision": "02",
-    "asset": "assets/demos/meet-stelli-motion-02-8d935fda.mp4",
-    "sha256": "8d935fda108cc98352bffeba82b48c9ff1c24b7dc052311503cab9523306bfb3",
-    "approved": "2026-12-29",
-    "refreshAppScreenshots": false
-  },
-  "Sunset-Sessions": {
-    "revision": "1.2-r2",
-    "asset": "assets/demos/sunset-sessions-12-r2-3134a415.mp4",
-    "sha256": "3134a415b61b1cf4e75046fbbe551ad93d69d8e4ed0fc09e1ed6f485a12a2be6",
-    "approved": "2026-12-29",
-    "refreshAppScreenshots": false
-  },
-  "Discover-Museum": {
-    "revision": "1.2-r3",
-    "asset": "assets/demos/discover-museum-12-r3-7fae1d52.mp4",
-    "sha256": "7fae1d5294cfc608afae7ff237631882577078cd32a95df378955bac56f60a92",
-    "approved": "2026-12-29",
-    "refreshAppScreenshots": false
+    "asset": "assets/demos/meet-stelli-v3-502df433.mp4",
+    "sha256": "502df43327a21c5da9e6d539c6c46fe58f2b9486e1fda81f5c99fc0e639a3835",
+    "poster": "assets/demos/meet-stelli-v3-502df433.webp",
+    "revision": "v3",
+    "approved": "2026-12-30"
   },
   "Synchronized-Playback": {
-    "asset": "assets/demos/synchronized-playback-60b1eaac.mp4",
-    "sha256": "60b1eaacbb4ee9c46c00e7959cd1876a7743caaf9fdf23648010e36fced8e4b9",
-    "poster": "assets/demos/synchronized-playback-60b1eaac.webp",
+    "asset": "assets/demos/synchronized-playback-v3-c48a206c.mp4",
+    "sha256": "c48a206c42a4c8e461e80e3fcb4446750d6f0124a0279520606917903dfb99b0",
+    "poster": "assets/demos/synchronized-playback-v3-c48a206c.webp",
+    "revision": "v3",
     "approved": "2026-12-30"
   },
   "Co-hosts": {
-    "asset": "assets/demos/co-hosts-1821c9ae.mp4",
-    "sha256": "1821c9ae04c4604745918699424295aac931c69ba5ead5fd0dc65650f7279be8",
-    "poster": "assets/demos/co-hosts-1821c9ae.webp",
+    "asset": "assets/demos/co-hosts-v3-2bfc89b2.mp4",
+    "sha256": "2bfc89b2c13e02129b3973094b6e141fe7c42030d5ab2d5a841678205c419e79",
+    "poster": "assets/demos/co-hosts-v3-2bfc89b2.webp",
+    "revision": "v3",
+    "approved": "2026-12-30"
+  },
+  "Clip-Library": {
+    "asset": "assets/demos/clip-library-v3-05bdff20.mp4",
+    "sha256": "05bdff20189bfc93bf1c25d14079adfda49f2b9c1422c6efbeec35374f3e665a",
+    "poster": "assets/demos/clip-library-v3-05bdff20.webp",
+    "revision": "v3",
+    "approved": "2026-12-30"
+  },
+  "Discover": {
+    "asset": "assets/demos/discover-v3-548077c2.mp4",
+    "sha256": "548077c2b8bdcc0b1e1378971c85ffe1ba9704ffa50fbedc9ab629f491da8e99",
+    "poster": "assets/demos/discover-v3-548077c2.webp",
+    "revision": "v3",
+    "approved": "2026-12-30"
+  },
+  "Shared-Photo-Gallery": {
+    "asset": "assets/demos/shared-photo-gallery-v3-e0cf069c.mp4",
+    "sha256": "e0cf069ccd14d4fd774642fc29af8ca8962d830eda0c674bfc470ae9db424233",
+    "poster": "assets/demos/shared-photo-gallery-v3-e0cf069c.webp",
+    "revision": "v3",
+    "approved": "2026-12-30"
+  },
+  "Web-Guests": {
+    "asset": "assets/demos/web-guests-v3-405cb3a4.mp4",
+    "sha256": "405cb3a4d4621729cb4efbd979f35e76e7ee9f2f51b6867e36cbfbf5c53a037e",
+    "poster": "assets/demos/web-guests-v3-405cb3a4.webp",
+    "revision": "v3",
     "approved": "2026-12-30"
   }
 }
