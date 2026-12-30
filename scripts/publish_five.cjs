@@ -9,7 +9,7 @@ const zlib = require('node:zlib');
 const [action, site, dir, suppliedDigest] = process.argv.slice(2);
 assert(['plan', 'apply', 'restore'].includes(action));
 assert(['crowdcue-dev', 'crowdcue-775b5'].includes(site));
-assert.equal(dir, '/private/tmp/stelli-web-motion/placement/' + site);
+assert.equal(dir, '/private/tmp/stelli-web-motion/order/' + site);
 const root = path.resolve(__dirname, '..');
 const git = args => cp.execFileSync('git', args, {cwd: root, maxBuffer: 64*1024*1024});
 const sha = git(['rev-parse', 'HEAD']).toString().trim();
@@ -48,7 +48,7 @@ const read = n => JSON.parse(fs.readFileSync(path.join(dir, n)));
       const proof = JSON.parse(fs.readFileSync(path.join(path.dirname(dir), 'dev-verified.json')));
       assert(proof.passed && proof.sourceSha === sha, 'Exact DEV verification required');
     }
-    if (site === 'crowdcue-775b5') assert.equal(current.version.name,'sites/crowdcue-775b5/versions/4410848d600c90e2');
+    if (site === 'crowdcue-775b5') assert.equal(current.version.name,'sites/crowdcue-775b5/versions/c8e0b1d8d354580d');
     const version = await api(current.version.name);
     const inventory = await api(version.name + '/files?pageSize=1000');
     assert(!inventory.nextPageToken);
