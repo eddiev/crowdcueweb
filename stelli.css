@@ -1,0 +1,597 @@
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-padding-top: 24px;
+}
+body {
+  --yellow: #ffcc00;
+  margin: 0;
+  color: #101015;
+  background: #faf9f4;
+  font:
+    400 clamp(17px, 1.36vw, 21px) / 1.42 "Helvetica Neue",
+    Arial,
+    sans-serif;
+  letter-spacing: -0.021em;
+  --x: 4.2vw;
+  --orb: linear-gradient(160deg, #ffe7a4, #ffb259 32%, #ec7883 56%, #8056dc 85%);
+  --mesh:
+    radial-gradient(ellipse at 8% 0%, #ffebaf, transparent 61%),
+    linear-gradient(152deg, #ffc76d 20%, #fc937b 53%, #e280aa 70%, #9071e9);
+}
+a {
+  color: inherit;
+  text-underline-offset: 4px;
+}
+header,
+footer,
+.stelli-brand,
+header nav,
+footer nav,
+footer > div {
+  display: flex;
+  align-items: center;
+  gap: 2.5vw;
+}
+header {
+  margin: 0 var(--x);
+  border-bottom: 2px solid;
+  height: clamp(80px, 7vw, 116px);
+  font-size: max(16px, 1.2vw);
+  font-weight: 600;
+}
+header a,
+footer a {
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+.stelli-brand {
+  margin-right: auto;
+  font-size: max(32px, 3vw);
+  gap: 0.22em;
+  letter-spacing: -0.067em;
+  font-weight: 700;
+  line-height: 1;
+}
+.stelli-brand img {
+  width: 1.16em;
+  height: 1.16em;
+  clip-path: circle(48.5%);
+}
+footer {
+  border-top: 2px solid;
+  padding: 36px var(--x);
+  font-size: 15px;
+}
+footer,
+footer nav,
+footer > div {
+  flex-wrap: wrap;
+}
+.page--guide main,
+.signup-main {
+  margin: 0 var(--x);
+}
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+h1,
+h2,
+h3 {
+  letter-spacing: -0.061em;
+  line-height: 0.98;
+  text-wrap: balance;
+}
+h1 {
+  font-size: 9.1vw;
+  line-height: 0.91;
+  margin-left: -0.045em;
+}
+.guide-intro h1:after,
+.signup-main h1:after {
+  content: "";
+  display: inline-block;
+  background: var(--orb);
+  border-radius: 50%;
+  width: 0.65em;
+  height: 0.65em;
+  margin-left: 0.18em;
+}
+h2 {
+  font-size: clamp(38px, 4.2vw, 76px);
+}
+h3 {
+  font-size: clamp(24px, 2.1vw, 42px);
+  margin: 1em 0 0.45em;
+}
+p {
+  margin: 1em 0;
+}
+button,
+input,
+textarea {
+  font: inherit;
+  letter-spacing: inherit;
+  color: inherit;
+}
+button,
+summary {
+  cursor: pointer;
+}
+.contact-form button,
+.guide-search button {
+  border: 0;
+  background: var(--yellow);
+  font-weight: 650;
+  padding: 15px 24px;
+  border-radius: 999px;
+}
+button:hover {
+  filter: brightness(0.96);
+}
+input,
+textarea {
+  display: block;
+  width: 100%;
+  background: white;
+  border: 1.5px solid #626262;
+  padding: 13px 16px;
+  border-radius: 13px;
+  margin: 7px 0 21px;
+}
+label,
+summary {
+  font-weight: 650;
+}
+textarea {
+  resize: vertical;
+}
+summary {
+  padding: 16px 0;
+}
+.skip-link:not(:focus) {
+  position: absolute;
+  left: -9999px;
+}
+.guide-intro,
+.signup-main {
+  display: grid;
+  grid-template-columns: 51% 43%;
+  justify-content: space-between;
+  padding: 4vw 0 5vw;
+  align-items: center;
+}
+.guide-lead,
+.access-intro {
+  max-width: 26em;
+  font-size: clamp(19px, 1.72vw, 30px);
+  line-height: 1.3;
+}
+.guide-eyebrow,
+.stelli-eyebrow {
+  font-size: 17px;
+  font-weight: 600;
+  margin: 0 0 20px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.guide-eyebrow:before,
+.stelli-eyebrow:before {
+  content: "";
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #ff963c;
+  flex: none;
+}
+.guide-start {
+  font-weight: bold;
+}
+.guide-overview {
+  padding: 3vw;
+  border-radius: 42px;
+  background: var(--mesh);
+}
+.guide-overview h2 {
+  font-size: 3.1vw;
+  line-height: 1.02;
+}
+.guide-overview p {
+  border-top: 1.5px solid;
+  margin: 1.3em 0 0;
+  padding-top: 1em;
+}
+.guide-overview strong {
+  font-size: 1.1em;
+}
+.guide-spark,
+.form-trap {
+  display: none;
+}
+.guide-layout {
+  display: grid;
+  grid-template-columns: 25% 69%;
+  justify-content: space-between;
+  border-top: 2px solid;
+  padding: 3vw 0;
+}
+.guide-nav {
+  position: sticky;
+  top: 18px;
+  max-height: 94vh;
+  overflow: auto;
+  align-self: start;
+  padding: 4px;
+}
+.guide-search div {
+  position: relative;
+}
+.guide-search input {
+  margin: 8px 0;
+}
+.guide-search button {
+  position: absolute;
+  right: 5px;
+  top: 5px;
+  padding: 3px 11px;
+  background: white;
+  font-size: 24px;
+}
+.guide-search p,
+.guide-updated,
+.signup-disclosure,
+.form-status,
+.signup-contact {
+  font-size: 16px;
+}
+.guide-contents a:not([hidden]) {
+  display: block;
+  border-top: 1px solid #cbc9c1;
+  padding: 9px 0;
+  font-size: 16px;
+  text-decoration: none;
+}
+.guide-contents a:hover,
+.guide-contents a[aria-current] {
+  font-weight: bold;
+}
+.guide-contents a[aria-current]:before {
+  content: "";
+  display: inline-block;
+  width: 0.55em;
+  height: 0.55em;
+  margin-right: 0.35em;
+  border-radius: 50%;
+  background: #723acf;
+}
+.guide-section {
+  border-bottom: 1.5px solid;
+  padding: 3vw 0;
+}
+.guide-section:first-of-type {
+  padding-top: 0;
+}
+.guide-section p,
+.guide-section li {
+  max-width: 62ch;
+}
+.guide-section li {
+  margin: 10px 0;
+}
+.guide-section ol,
+.guide-section ul {
+  padding-left: 1.5em;
+}
+.guide-section li::marker {
+  font-weight: bold;
+}
+.guide-columns,
+.guide-steps {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2vw;
+}
+.guide-steps {
+  grid-template-columns: repeat(3, 1fr);
+  margin-top: 2em;
+}
+.guide-steps article {
+  display: flex;
+  flex-direction: column;
+  font-size: 17px;
+  border-top: 2px solid;
+  padding-top: 18px;
+}
+.guide-steps span {
+  display: grid;
+  place-items: center;
+  height: 50px;
+  width: 50px;
+  background: #ffbf38;
+  border-radius: 50%;
+  font-size: 24px;
+  font-weight: bold;
+}
+.guide-steps article:nth-child(2) span {
+  background: #ff963c;
+}
+.guide-steps article:nth-child(3) span {
+  background: #beafff;
+}
+.guide-steps img {
+  margin-top: auto;
+  width: 100%;
+  height: auto;
+  border-radius: 20px;
+}
+.guide-note {
+  border-left: 6px solid #ffcc00;
+  padding-left: 18px;
+}
+.guide-answer {
+  border-bottom: 1px solid #ccc;
+}
+.guide-table-wrap {
+  overflow: auto;
+}
+table {
+  border-collapse: collapse;
+  font-size: 16px;
+  text-align: left;
+  width: 100%;
+}
+th,
+td {
+  padding: 12px 8px;
+  border-bottom: 1px solid #bbb;
+}
+thead {
+  background: #ffda56;
+}
+.guide-support {
+  padding: 3vw 0;
+}
+.guide-section,
+.guide-content,
+.guide-nav {
+  min-width: 0;
+}
+.signup-main {
+  align-items: start;
+  min-height: min(70vh, 700px);
+}
+.contact-form {
+  padding: 2.5vw;
+  background: #efece5;
+  border-radius: 32px;
+}
+.contact-form button {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+/* Draw directional icons independently of the platform emoji font. */
+.arrow,
+.contact-form button::after {
+  content: "";
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  vertical-align: -0.13em;
+  background: currentColor;
+  clip-path: polygon(4% 44%, 72% 44%, 45% 17%, 54% 8%, 96% 50%, 54% 92%, 45% 83%, 72% 56%, 4% 56%);
+}
+.arrow-out,
+.contact-form button::after {
+  transform: rotate(-45deg);
+  align-self: center;
+}
+.arrow-left { transform: rotate(180deg); }
+.arrow-up { transform: rotate(-90deg); }
+.arrow-down { transform: rotate(90deg); }
+.signup-contact {
+  margin-top: 3em;
+}
+.signup-main h1 {
+  font-size: 8.8vw;
+}
+.form-status {
+  margin-bottom: 0;
+}
+.guide-section:nth-of-type(3n) .guide-eyebrow:before {
+  background: #9875eb;
+}
+@media (max-width: 900px) {
+  .guide-layout,
+  .guide-intro,
+  .signup-main,
+  .guide-columns,
+  .guide-steps {
+    display: block;
+  }
+  .guide-nav {
+    position: static;
+    max-height: none;
+    overflow: visible;
+    padding: 4px 0;
+    border-bottom: 2px solid;
+    margin: 16px 0 30px;
+  }
+  .guide-section,
+  .guide-support {
+    padding: 32px 0;
+  }
+  .guide-steps article {
+    margin-top: 28px;
+  }
+  .guide-steps img {
+    max-width: 390px;
+  }
+  .guide-steps h3 {
+    margin: 15px 0 0;
+  }
+  .guide-overview,
+  .contact-form {
+    margin: 32px 0 20px;
+    padding: 26px;
+    border-radius: 28px;
+  }
+  .guide-overview h2 {
+    font-size: 36px;
+  }
+  h1,
+  .signup-main h1 {
+    font-size: 15vw;
+  }
+  .signup-main h1 {
+    font-size: 14.8vw;
+  }
+  .signup-contact {
+    margin-top: 1em;
+  }
+  .guide-intro,
+  .signup-main {
+    padding: 36px 0 16px;
+  }
+  .guide-eyebrow,
+  .stelli-eyebrow {
+    font-size: 15px;
+    margin-bottom: 16px;
+  }
+  body {
+    --x: 5vw;
+  }
+  .stelli-brand {
+    font-size: 27px;
+  }
+  header {
+    height: 74px;
+    font-size: 14px;
+  }
+  header nav,
+  header {
+    gap: 4vw;
+  }
+  footer .stelli-brand {
+    width: 100%;
+  }
+  footer nav,
+  footer > div {
+    gap: 16px;
+  }
+  .guide-search input {
+    font-size: 16px;
+  }
+  .contact-form {
+    padding: 22px;
+  }
+  .contact-form textarea {
+    height: 120px;
+  }
+  .signup-disclosure,
+  .form-status {
+    font-size: 14px;
+  }
+}
+@media (min-width: 901px) {
+  .signup-main h1 {
+    font-size: 8vw;
+    white-space: nowrap;
+  }
+}
+@media (max-width: 500px) {
+  .signup-main {
+    padding-top: 24px;
+  }
+  .signup-main .access-intro {
+    font-size: 18px;
+    margin: 13px 0;
+  }
+  .contact-form {
+    margin-top: 20px;
+    padding: 18px;
+  }
+  .contact-form textarea {
+    height: 100px;
+  }
+  .contact-form input,
+  .contact-form textarea {
+    margin: 5px 0 13px;
+    padding: 11px;
+  }
+  .signup-disclosure {
+    margin: 11px 0;
+  }
+  .signup-main .stelli-eyebrow {
+    margin-bottom: 12px;
+  }
+}
+[hidden] {
+  display: none !important;
+}
+:focus-visible {
+  outline: 3px solid #4730c1;
+  outline-offset: 4px;
+}
+.skip-link:focus {
+  display: block;
+  padding: 12px;
+}
+.form-status.is-error {
+  color: #8c1827;
+}
+.form-status:empty {
+  margin: 0;
+}
+.contact-form button:disabled {
+  opacity: 0.7;
+  cursor: wait;
+}
+.guide-steps img {
+  aspect-ratio: 4/3;
+  object-fit: cover;
+}
+.guide-contents a {
+  padding-left: 3px;
+}
+.guide-contents a:focus-visible {
+  outline-offset: -3px;
+}
+@media (max-width: 360px) {
+  header {
+    font-size: 13px;
+    gap: 10px;
+  }
+  header nav {
+    gap: 10px;
+  }
+}
+@media print {
+  .guide-header,
+  .guide-nav,
+  .guide-footer,
+  .guide-start,
+  .guide-support,
+  .guide-updated {
+    display: none;
+  }
+  .guide-intro,
+  .guide-layout {
+    display: block;
+    margin: 0;
+    padding: 15px;
+  }
+  .guide-overview {
+    display: none;
+  }
+  .guide-section {
+    break-inside: avoid;
+  }
+}
