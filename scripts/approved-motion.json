@@ -6,13 +6,6 @@
     "revision": "v3",
     "approved": "2026-12-30"
   },
-  "Synchronized-Playback": {
-    "asset": "assets/demos/synchronized-playback-v3-c48a206c.mp4",
-    "sha256": "c48a206c42a4c8e461e80e3fcb4446750d6f0124a0279520606917903dfb99b0",
-    "poster": "assets/demos/synchronized-playback-v3-c48a206c.webp",
-    "revision": "v3",
-    "approved": "2026-12-30"
-  },
   "Co-hosts": {
     "asset": "assets/demos/co-hosts-v3-2bfc89b2.mp4",
     "sha256": "2bfc89b2c13e02129b3973094b6e141fe7c42030d5ab2d5a841678205c419e79",
@@ -45,6 +38,13 @@
     "asset": "assets/demos/web-guests-v3-405cb3a4.mp4",
     "sha256": "405cb3a4d4621729cb4efbd979f35e76e7ee9f2f51b6867e36cbfbf5c53a037e",
     "poster": "assets/demos/web-guests-v3-405cb3a4.webp",
+    "revision": "v3",
+    "approved": "2026-12-30"
+  },
+  "Synchronized-Playback": {
+    "asset": "assets/demos/synchronized-playback-v3-c48a206c.mp4",
+    "sha256": "c48a206c42a4c8e461e80e3fcb4446750d6f0124a0279520606917903dfb99b0",
+    "poster": "assets/demos/synchronized-playback-v3-c48a206c.webp",
     "revision": "v3",
     "approved": "2026-12-30"
   }
